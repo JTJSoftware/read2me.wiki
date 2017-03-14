@@ -6,4 +6,4 @@ Read2Me reads webpages in Firefox and emails in Thunderbird. Works in linux and 
 
 On linux OS it uses the festival text-to-speech engine. On Mac OS it uses the SAY tts engine.
 
-The original work was sponsored by Linspire OS
+The original work was sponsored by Linspire OS for their lbrowser(web browser) and lmail(email) clients
